@@ -1,0 +1,6 @@
+fiscal_year,fiscal_year_end,total_revenue_usd_mn,data_center_usd_mn,gaming_usd_mn,data_center_share_pct,source
+FY2022,2022-01-30,26914,10613,12462,39.4,My DCF project revenue_by_market.csv from Nvidia 10-K filings (SEC EDGAR)
+FY2023,2023-01-29,26974,15005,9067,55.6,My DCF project revenue_by_market.csv from Nvidia 10-K filings (SEC EDGAR)
+FY2024,2024-01-28,60922,47525,10447,78.0,My DCF project revenue_by_market.csv from Nvidia 10-K filings (SEC EDGAR)
+FY2025,2025-01-26,130497,115186,11350,88.3,My DCF project revenue_by_market.csv from Nvidia 10-K filings (SEC EDGAR)
+FY2026,2026-01-25,215938,193737,16042,89.7,My DCF project revenue_by_market.csv from Nvidia 10-K filed Feb 25 2026 (SEC EDGAR)
